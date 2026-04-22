@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+package-lock.json
+
+# DB & data
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+keys.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Build
+frontend/dist/
+backend/app/static/
+.worktrees/
+.cel-context.md
+.gstack/

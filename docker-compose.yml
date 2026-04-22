@@ -1,0 +1,14 @@
+services:
+  zenmux-insight:
+    # Default: build from source (no Docker Hub publish required).
+    # If you've published your own image, swap `build: .` for `image: your/zenmux-insight:tag`.
+    build: .
+    image: zenmux-insight:local
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - INSIGHT_LOG_LEVEL=INFO
+      - TZ=Asia/Shanghai
+    restart: unless-stopped
